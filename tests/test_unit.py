@@ -86,7 +86,3 @@ def test_tenant_from_dict():
     with pytest.raises(ValidationError):
         data['rent_pln'] = "1500PLN"  # Invalid field
         wrong_tenant = Tenant(**data)
-
-
-def test_celowy_blad():
-    assert 1 == 2
